@@ -77,7 +77,7 @@
 ## File Commands
 
 <WRAP info round>***__Info__***
-All File Commands are identical to the file commands available on the uMMC (shown below).  Be sure to prefix each command with "''FC''".  e.g. ''**FC** O 1 R /FILE.TXT''
+All File Commands are identical to the file commands available on the uMMC (shown below).  Be sure to prefix each command with "`FC`".  e.g. **`FC`**` O 1 R /FILE.TXT`
 </WRAP>
 
   * [Set Attributes](:ummc:documentation:command:set_attributes)
