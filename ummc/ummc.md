@@ -1,0 +1,21 @@
+# uMMC Serial Data Module
+
+![|uMMC Serial Data Module](https://raw.githubusercontent.com/wiki/RogueRobotics/RogueDocs/images/products/small/small-ummc-dual-1.jpg)
+
+|Current Hardware Version:  |
+|---------------------------|
+|  uMMC-200 (A1)            |
+
+|Hardware Version  |  Latest Firmware Version  |
+|------------------|---------------------------|
+|uMMC-100          |  102.08                   |
+|uMMC-200          |  200.01                   |
+
+Below are resources available for the uMMC Serial Data Module.
+
+  * [uMMC Product Page](http://www.roguerobotics.com/products/electronics/ummc)
+  * [Online Documentation](documentation)
+  * [uMMC-200-A1 Schematic and other Data](https://drive.google.com/folderview?id=0BxcFNQX9fJt9STJEZFRkNVZXM1k#list)
+  * [Libraries](code-libraries)
+  * [Projects and Examples](code)
+  * [Firmware - See what's new!](ummc-beta)
